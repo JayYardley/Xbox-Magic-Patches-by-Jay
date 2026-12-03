@@ -1,0 +1,16 @@
+#Jay's Magic Patcher (www.jayxbox.com)
+system=Xbox
+game-title=Grand Theft Auto - III
+region=NTSC
+version=5454000E (TT-014) {6EF97BB4}
+author=KvFxKaido
+notes=60 FPS. Also makes the game timestep follow real time (as in Vice City), so game speed stays normal at 60 FPS.
+#60 FPS (presentation interval, device setup)
+897DE8C745EC02000080E8D4D90200
+897DE8C745EC01000080E8D4D90200
+#60 FPS (presentation interval, render path)
+C70594C1260002000080E83138FAFF
+C70594C1260001000080E83138FAFF
+#60 FPS (game speed: use the measured frame time as the timestep)
+F30F590DC0B32A00F30F580D28D13A000105482F3300
+F30F590DC0B32A000F28C190909090900105482F3300
