@@ -2,7 +2,7 @@
 system=Xbox
 game-title=Grand Theft Auto - III
 region=NTSC
-version=5454000E (TT-014) {6EF97BB4}
+version=5454000E (TT-014) {84B5E974}
 author=KvFxKaido
 notes=60 FPS. Also makes the game timestep follow real time (as in Vice City), so game speed stays normal at 60 FPS.
 #60 FPS (presentation interval, device setup)
