@@ -1,0 +1,10 @@
+#Jay's Magic Patcher (www.jayxbox.com)
+system=Xbox
+game-title=Grand Theft Auto - San Andreas
+region=NTSC
+version=54540082
+author=jjrpayne
+notes=This patch fixes the game's widescreen mode so it expands the screen instead of cropping it. Make sure widescreen is enabled on your Xbox.
+#Camera FOV constant: 70.0 -> 83.0
+0000704200008C42000016430000344200004842
+000070420000A642000016430000344200004842
