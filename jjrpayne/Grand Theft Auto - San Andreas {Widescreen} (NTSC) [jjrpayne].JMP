@@ -2,7 +2,7 @@
 system=Xbox
 game-title=Grand Theft Auto - San Andreas
 region=NTSC
-version=54540082
+version=545400A3, 54540082
 author=jjrpayne
 notes=This patch fixes the game's widescreen mode so it expands the screen instead of cropping it. Make sure widescreen is enabled on your Xbox.
 #Camera FOV constant: 70.0 -> 83.0
