@@ -1,0 +1,11 @@
+#Jay's Magic Patcher (www.jayxbox.com)
+system=Xbox
+game-title=Motocross Mania 3
+region=NTSC, PAL
+version=54540015 (TT-021) {87253DB3}
+author=Zorlon
+notes=480i Fix
+#480i Fix
+0x17D7BC:9090518B4E2C528B56046A00
+#480i Fix
+0x181E71:508B4730508B472C518B4F04906A0090
