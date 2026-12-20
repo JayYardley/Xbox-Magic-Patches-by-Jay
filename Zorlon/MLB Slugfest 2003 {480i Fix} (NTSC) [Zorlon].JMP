@@ -1,0 +1,11 @@
+#Jay's Magic Patcher (www.jayxbox.com)
+system=Xbox
+game-title=MLB Slugfest 2003
+region=NTSC
+version=4D570008 (MW-008) {CDDFCD5A}
+author=Zorlon
+notes=480i Fix
+#480i Fix
+0x1C2951:EB61
+#480i Fix
+0x1C29B4:8061289F8BCFE994FFFFFF
