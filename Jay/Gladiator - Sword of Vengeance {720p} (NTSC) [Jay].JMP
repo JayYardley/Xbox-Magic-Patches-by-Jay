@@ -4,7 +4,7 @@ game-title=Gladiator - Sword of Vengeance
 region=NTSC
 version=4143001A (AC-026) {E56C7D6B} {A378AE64}
 author=Jay
-notes=Reclaimed some memory from the static memory heap pool, there was enough to go around.<br>Setup the standard back buffer etc<br>Fixing the bloom was necessary as it was stuck in top left corner, Xploded the xbe and trampolined the new bloom config while also reducing from 32-bit to 16-bit depth.<br><br>This patch was used for training XBETune: https://github.com/JayYardley/XBETune
+notes=Reclaimed some memory from the static memory heap pool, there was enough to go around.<br>Setup the standard back buffer etc<br>Fixing the bloom was necessary as it was stuck in top left corner, Xploded the xbe and trampolined the new bloom config while also reducing from 32-bit to 16-bit depth.
 #Header Edit - Limit RAM 64MB (OFF)
 0x124:01
 #Reclaim RAM from game heap (Roughly 6MiB)
