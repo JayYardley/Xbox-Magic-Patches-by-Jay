@@ -2,13 +2,13 @@
 system=Xbox
 game-title=Mortal Kombat - Deadly Alliance
 region=NTSC
-version=4D57000C (MW-012)
+version=4D57000C (MW-012) {68BE531A}
 author=Nemesis2000
-notes=
-#Widescreen A
+notes=Widescreen + optional performance boosts
+#Widescreen
 0051E8DEA0140083C408681FC9293FE8
 0051E8DEA0140083C408680000483FE8
-#Widescreen B
+#Widescreen
 0A0083C40468ABAAAA3F8B55F4526A00
 0A0083C40468388EE33F8B55F4526A00
 # FMV's fix
