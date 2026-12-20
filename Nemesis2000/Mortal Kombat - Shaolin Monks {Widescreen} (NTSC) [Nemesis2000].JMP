@@ -2,16 +2,16 @@
 system=Xbox
 game-title=Mortal Kombat - Shaolin Monks
 region=NTSC
-version=4D570029 (MW-041)
+version=4D570029 (MW-041) {31570ACA}
 author=Nemesis2000
-notes=
+notes=Widescreen + Cutscene bar removal
 #Widescreen
 8B86C00000008B15249263008B8EC400
 A175805500908B15249263008B8EC400
-#Cutscenes Letterbox Fix A
+#Cutscenes Letterbox Fix
 0000B042
 0000803F
-#Cutscenes Letterbox Fix B
+#Cutscenes Letterbox Fix
 0000B042
 0000803F
 # FMV's fix
