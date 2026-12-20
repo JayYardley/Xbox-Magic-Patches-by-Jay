@@ -1,19 +1,19 @@
 #Jay's Magic Patcher (www.jayxbox.com)
 system=Xbox
 game-title=Midtown Madness 3
-region=NTSC+PAL
-version=4D53002A (MS-042)
+region=Multi-region
+version=4D53002A (MS-042) {797736B0} {AC41DCD8} {B0608297}
 author=Nemesis2000
-notes=
-#Widescreen A
+notes=Widescreen. Should work on all but Japan version 05 {C2EBAD7D}
+#Widescreen
 CCCCCCCCCCCCCCCC8B44240485C0689C
 35FA0E3CCCCCCCCC8B44240485C0689C
-#Widescreen B
+#Widescreen
 D80D9C5F3800D80D88503800D9F2DDD8
 D80D88E20800D9F2DDD8D80D205F3800
-#Widescreen C
+#Widescreen
 D905205F3800
 D90568A73600
-#Widescreen D
+#Widescreen
 D905205F3800
 D90568A73600
