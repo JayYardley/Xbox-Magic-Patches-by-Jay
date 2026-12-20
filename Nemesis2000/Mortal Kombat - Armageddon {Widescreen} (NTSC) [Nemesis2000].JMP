@@ -2,9 +2,9 @@
 system=Xbox
 game-title=Mortal Kombat - Armageddon
 region=NTSC
-version=4D570034 (MW-052)
+version=4D570034 (MW-052) {8DB78277}
 author=Nemesis2000
-notes=Native Widescreen Support
+notes=Widescreen + Custscene bar removal
 #Zoom (Optional)
 F55BB042
 0000C042
